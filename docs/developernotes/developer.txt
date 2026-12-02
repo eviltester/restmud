@@ -27,9 +27,20 @@ For heroku:
 
 Deploy the restmud-web-games-bundle
 
-mvn heroku:deploy
+- cd restmud-web-games-bundle
+- `heroku deploy:jar target/restmud-web-games-bundle-1.1.0-jar-with-dependencies.jar --app restmud`
+
+had to add `:target/*` to the procfile when deploying fat app
+
+
 heroku local web -f Procfile.windows
 
+
+To see the app on heroku then
+
+https://restmud.herokuapp.com/
+
+Note: the registration code is configured by config environment variables on heroku
 
 
 Heroku
